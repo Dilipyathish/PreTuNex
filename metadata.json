@@ -1,0 +1,6 @@
+{
+  "name": "PreTuNex — Electric Current Bill Calculator",
+  "description": "Modern electricity bill calculator with automatic unit consumption, slab-based charges, fixed charges, tax calculation, usage statistics, and printable itemized receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
